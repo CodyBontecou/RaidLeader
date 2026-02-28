@@ -1,0 +1,17 @@
+## Interface: 20504
+## Title: RaidLeader
+## Notes: Raid assignment and announcement automation for TBC Classic raids. Starting with Gruul's Lair.
+## Author: RaidLeader Team
+## Version: 1.0.0
+## SavedVariables: RaidLeaderDB
+## OptionalDeps: Ace3, LibGroupTalents-1.0, LibDeflate, LibDBIcon-1.0
+
+Libs\embeds.xml
+
+Locale\enUS.lua
+
+Data\GruulsLair.lua
+
+RaidLeader.lua
+RaidLeader_UI.lua
+RaidLeader_Announce.lua
